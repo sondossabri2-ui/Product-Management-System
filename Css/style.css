@@ -1,0 +1,96 @@
+body {
+  min-height: 100vh;
+  margin: 0;
+  font-family: Arial, sans-serif;
+  position: relative;
+  color: #d1ecf1;
+  background-color: #f5f5f5;  }
+
+.bg-blur {
+  position: fixed;
+  inset: 0;
+  background: url("../cards.jpeg") no-repeat center center/cover;
+  filter: blur(5px) brightness(0.8); 
+  z-index: -1;
+}
+
+.box {
+  background-color: rgba(72, 72, 72, 0.95); 
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.25); 
+  backdrop-filter: blur(4px); 
+}
+
+
+.navbar {
+  backdrop-filter: blur(4px);
+  background-color: rgba(0, 0, 0, 0.6) !important;
+  animation: slideDown 0.8s ease;
+}
+
+@keyframes slideDown {
+  0% { transform: translateY(-100%); opacity: 0; }
+  100% { transform: translateY(0); opacity: 1; }
+}
+
+.btn {
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  transform: scale(1.07);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.child {
+  animation: floatIn 1.2s ease forwards;
+}
+
+@keyframes floatIn {
+  0% {
+    opacity: 0;
+    transform: translateY(60px) scale(0.95);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes rowFade {
+  from {
+    opacity: 0;
+    transform: translateX(-30px);
+    background-color: #d1ecf1;
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+    background-color: transparent;
+  }
+}
+
+.new-row {
+  animation: rowFade 0.8s ease;
+}
+
+@keyframes shake {
+  0% { transform: translateX(0); }
+  25% { transform: translateX(-5px); }
+  50% { transform: translateX(5px); }
+  75% { transform: translateX(-5px); }
+  100% { transform: translateX(0); }
+}
+
+.shake {
+  animation: shake 0.4s;
+  border: 2px solid #dc3545;
+}
+
+@media (max-width: 768px) {
+  .w-50 {
+    width: 90% !important;
+  }
+}
+

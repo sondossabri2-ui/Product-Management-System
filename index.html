@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Management System</title>
+    <link rel="shortcut icon" href="./ee.jpeg" type="image/x-icon">
+    <link rel="stylesheet" href="Css/bootstrap.min.css">
+    <link rel="stylesheet" href="Css/style.css">
+
+</head>
+<body >
+   <div class="bg-blur"></div>
+<div class="container">
+  <nav class="navbar navbar-expand-lg bg-dark">
+    <div class="container-fluid">
+      <a class="navbar-brand text-white mx-auto fs-2 fw-bold text-center" href="#">
+        Product Management System
+      </a>
+    </div>
+  </nav>
+</div>
+
+  <div class="content">
+
+    <div class="w-50 mx-auto py-5 child">
+
+        <div class="form-group mb-3">
+            
+            <label for="ProductName " class="mb-3 fw-bolder fs-5">Product Name:</label> 
+            <input type="text" id="ProductName" onkeyup="validationProductName()"  class=" form-control">
+            <p class="text-danger d-none" id="nameError">invaild ProductName hint (Start with a Capital letter from 4 to 8 letters )</p>
+        </div>
+        <div class="form-group mb-3">
+            <label for="ProductPrice" class="mb-3 fw-bolder fs-5">ProductPrice</label>
+            <input type="number" id="ProductPrice" onkeyup="validationProductPrice()" class=" form-control">
+            <p class="text-danger d-none" id="priceError">invaild ProductPrice</p>
+
+        </div>
+        <div class="form-group mb-3">
+            <label for="ProductCate" class="mb-3 fw-bolder fs-5">ProductCate</label>
+            <input type="text" id="ProductCate" class=" form-control">
+        </div>
+        <div class="form-group mb-3">
+            <label for="ProductDesc" class="mb-3 fw-bolder fs-5">ProductDesc</label>
+            <input type="text" id="ProductDesc" class=" form-control">
+        </div>
+        <button type="submit" id="mainBtn" onclick="addProduct()" class=" btn btn-outline-dark" >AddProduct</button>
+
+    </div>
+
+    <div class="w-50 mx-auto mb-5">
+      <label for="Search">Search</label>
+      <input type="search" oninput="searchProduct(this.value)" id="Search" class="form-control">
+    </div>
+<div class="w-50 mx-auto">
+    <table class="table">
+        <thead>
+            <th>index</th>
+            <th>ProductName</th>
+            <th>ProductPrice</th>
+            <th>ProductCate</th>
+            <th>ProductDesc</th>
+            <th>Update</th>
+            <th>Delete</th>
+
+        </thead>
+        <tbody id="Tbody">
+           
+        </tbody>
+    </table>
+</div>
+</div>
+    <script src="./Js/bootstrap.bundle.min.js"></script>
+    <script src="./Js/index.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
